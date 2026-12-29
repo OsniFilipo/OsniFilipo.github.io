@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osni Filipo | Data Analyst Portfolio</title>
+<meta name="description" content="Junior data analyst portfolio: SQL and Python projects | Portfólio de analista de dados júnior: projetos em SQL e Python">
+<style>
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--blue:#1b3fab;--yellow:#ffd23f;--ink:#10193a;--soft:#56628a;--pale:#e8eefc;--line:#cbd6f2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html[lang=en] .pt,html:not([lang=en]) .en{display:none}
+body{font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--blue);font-weight:600;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+h1,h2,h3{font-stretch:118%;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+.hero{background:var(--blue);color:#fff;padding-bottom:72px}
+.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;padding:22px 0 56px}
+nav a{text-decoration:none} nav a:hover{text-decoration:underline}
+.lang{margin-left:auto;display:flex}
+button{font:600 1rem Archivo,system-ui,sans-serif;cursor:pointer;min-height:44px;padding:0 16px;border:1.5px solid #fff;background:none;color:#fff}
+button+button{border-left:0}
+button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+h1{font-size:clamp(2.6rem,5.4vw,4.2rem);font-weight:800}
+.role{font-size:1.45rem;font-weight:500;margin:12px 0 22px}
+.lead{max-width:33em;font-size:1.125rem}
+.game p{max-width:32em}
+.game .q{font-size:1.25rem;font-weight:700;line-height:1.35;margin-bottom:16px}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;margin:20px 0 16px}
+.dots i{aspect-ratio:1;border-radius:50%;border:1.5px solid #8ea6ee;transition:background .25s,border-color .25s}
+.dots i.on{background:var(--yellow);border-color:var(--yellow)}
+main section{padding:84px 0}
+h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
+.proj{display:grid;grid-template-columns:5fr 6fr;gap:64px;padding:52px 0;border-top:1px solid var(--line);align-items:center}
+h2+.proj{margin-top:36px}
+h3{font-size:1.65rem;font-weight:750;margin-bottom:14px}
+h4{font-size:1rem;font-weight:700;margin-bottom:8px}
+.txt p{max-width:34em;margin-bottom:14px}
+.tools{color:var(--soft)}
+figcaption{color:var(--soft);font-size:.9375rem;margin-top:16px}
+.pair{display:grid;gap:26px}
+.bar{display:grid;grid-template-columns:9.6em 1fr 3.6em;gap:12px;align-items:center;margin:9px 0}
+.lab{font-size:.9688rem;line-height:1.25}
+.track{background:var(--pale);height:26px;display:block}
+.track i{display:block;height:100%;background:var(--blue);min-width:2px}
+.bar b,.cols b{font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end;text-align:center}
+.cols i{display:block;background:var(--blue);margin:4px 0 8px}
+.cols span{font-size:.875rem;color:var(--soft);line-height:1.2;display:block}
+.about{background:var(--pale)}
+.about .wrap{display:grid;grid-template-columns:280px 1fr;gap:64px;align-items:start}
+.about img{width:100%;height:auto;display:block}
+.about p{max-width:38em;margin-top:18px}
+dl{margin-top:28px;display:grid;grid-template-columns:9em 1fr;gap:10px 20px;max-width:40em}
+dt{font-weight:700} dd{margin:0}
+.contact p{margin:16px 0 26px;max-width:36em}
+.contact ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:1.25rem}
+@media(max-width:820px){.top,.proj,.about .wrap{grid-template-columns:1fr;gap:36px}nav{padding-bottom:36px}.about img{max-width:220px}main section{padding:60px 0}.dots{gap:5px}}
+@media(max-width:480px){.wrap{padding:0 20px}.lang{margin-left:0;width:100%}.bar{grid-template-columns:7em 1fr 3.4em;gap:8px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.cols{gap:7px}.cols span{font-size:.8125rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dots i{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav aria-label="Menu"><a href="#projects"><span class="en" lang="en">Projects</span><span class="pt" lang="pt-BR">Projetos</span></a><a href="#about"><span class="en" lang="en">About</span><span class="pt" lang="pt-BR">Sobre</span></a><a href="#contact"><span class="en" lang="en">Contact</span><span class="pt" lang="pt-BR">Contato</span></a>
+<div class="lang" role="group" aria-label="Language | Idioma"><button data-lang="en" aria-pressed="true">English</button><button data-lang="pt-BR" aria-pressed="false">Português</button></div></nav>
+<div class="top"><div>
+<h1>Osni Filipo</h1>
+<p class="role"><span class="en" lang="en">Junior data analyst</span><span class="pt" lang="pt-BR">Analista de dados júnior</span></p>
+<p class="en lead" lang="en">I use SQL and Python to answer practical questions with data, and explain the answer in plain words. I am looking for a remote role, or an on-site one in Brazil.</p><p class="pt lead" lang="pt-BR">Uso SQL e Python para responder perguntas práticas com dados e explico a resposta de um jeito simples. Procuro uma vaga remota ou presencial no Brasil.</p>
+</div>
+<div class="game">
+<p class="en q" lang="en">A fraud team can check only 200 purchases. How should it choose them?</p><p class="pt q" lang="pt-BR">Uma equipe antifraude só pode checar 200 compras. Como escolher?</p>
+<div role="group" aria-label="Strategy | Estratégia"><button data-s="rule" aria-pressed="false"><span class="en" lang="en">Simple rule</span><span class="pt" lang="pt-BR">Regra simples</span></button><button data-s="model" aria-pressed="true"><span class="en" lang="en">My model</span><span class="pt" lang="pt-BR">Meu modelo</span></button></div>
+<div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div aria-live="polite">
+<div id="model"><p class="en" lang="en">With my model, <strong>151 of the 200</strong> were real frauds, in a day with 201 frauds.</p><p class="pt" lang="pt-BR">Com o meu modelo, <strong>151 das 200</strong> eram fraudes de verdade, em um dia com 201 fraudes.</p></div>
+<div id="rule" hidden><p class="en" lang="en">With a simple rule, about <strong>1 in 200</strong> would be fraud. It flagged 10,963 purchases to find 66.</p><p class="pt" lang="pt-BR">Com uma regra simples, cerca de <strong>1 em 200</strong> seria fraude. Ela marcou 10.963 compras para achar 66.</p></div>
+</div></div></div></div></header>
+<main>
+<section id="projects"><div class="wrap"><h2><span class="en" lang="en">Four questions, four projects</span><span class="pt" lang="pt-BR">Quatro perguntas, quatro projetos</span></h2>
+<article class="proj "><div class="txt"><h3><span class="en" lang="en">Which frauds cost the most?</span><span class="pt" lang="pt-BR">Quais fraudes custam mais caro?</span></h3><p class="en" lang="en">Many frauds are tiny, but the few large ones take half of the money. I analyzed 283,726 real card purchases in SQL, trained a model to choose which ones to review, and compared card fraud in Brazil and Europe.</p><p class="pt" lang="pt-BR">Muitas fraudes são minúsculas, mas as poucas grandes levam metade do dinheiro. Analisei 283.726 compras reais em SQL, treinei um modelo para escolher quais revisar e comparei a fraude em cartão no Brasil e na Europa.</p><p class="tools">SQL, Python, Pandas, Scikit-learn</p><p><a href="https://github.com/OsniFilipo/fraud-detection-sql"><span class="en" lang="en">See the project on GitHub</span><span class="pt" lang="pt-BR">Ver o projeto no GitHub</span></a></p></div><figure><div class="pair"><div><h4><span class="en" lang="en">Share of frauds</span><span class="pt" lang="pt-BR">Parte das fraudes</span></h4><div class="bars "><div class="bar"><span class="lab"><span class="en" lang="en">Up to 1.00</span><span class="pt" lang="pt-BR">Até 1,00</span></span><span class="track"><i style="width:60.0%"></i></span><b><span class="en" lang="en">36%</span><span class="pt" lang="pt-BR">36%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">Above 500</span><span class="pt" lang="pt-BR">Acima de 500</span></span><span class="track"><i style="width:11.7%"></i></span><b><span class="en" lang="en">7%</span><span class="pt" lang="pt-BR">7%</span></b></div></div></div><div><h4><span class="en" lang="en">Share of losses</span><span class="pt" lang="pt-BR">Parte do prejuízo</span></h4><div class="bars hot"><div class="bar"><span class="lab"><span class="en" lang="en">Up to 1.00</span><span class="pt" lang="pt-BR">Até 1,00</span></span><span class="track"><i style="width:0.3%"></i></span><b><span class="en" lang="en">0.2%</span><span class="pt" lang="pt-BR">0,2%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">Above 500</span><span class="pt" lang="pt-BR">Acima de 500</span></span><span class="track"><i style="width:86.7%"></i></span><b><span class="en" lang="en">52%</span><span class="pt" lang="pt-BR">52%</span></b></div></div></div></div><figcaption><span class="en" lang="en">Frauds by purchase amount. European cards, two days of 2013.</span><span class="pt" lang="pt-BR">Fraudes por valor da compra. Cartões europeus, dois dias de 2013.</span></figcaption></figure></article>
+<article class="proj "><div class="txt"><h3><span class="en" lang="en">Who is about to cancel?</span><span class="pt" lang="pt-BR">Quem está prestes a cancelar?</span></h3><p class="en" lang="en">In a telecom company, the type of contract separates who stays from who leaves. On customers it had never seen, the model found 78% of those who canceled.</p><p class="pt" lang="pt-BR">Em uma empresa de telefonia, o tipo de contrato separa quem fica de quem sai. Em clientes que nunca tinha visto, o modelo encontrou 78% dos que cancelaram.</p><p class="tools">Python, Pandas, Scikit-learn</p><p><a href="https://github.com/OsniFilipo/customer-churn-analysis"><span class="en" lang="en">See the project on GitHub</span><span class="pt" lang="pt-BR">Ver o projeto no GitHub</span></a></p></div><figure><div class="bars "><div class="bar"><span class="lab"><span class="en" lang="en">Monthly contract</span><span class="pt" lang="pt-BR">Contrato mensal</span></span><span class="track"><i style="width:85.4%"></i></span><b><span class="en" lang="en">42.7%</span><span class="pt" lang="pt-BR">42,7%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">Two-year contract</span><span class="pt" lang="pt-BR">Contrato de dois anos</span></span><span class="track"><i style="width:5.6%"></i></span><b><span class="en" lang="en">2.8%</span><span class="pt" lang="pt-BR">2,8%</span></b></div></div><figcaption><span class="en" lang="en">Customers who canceled, by contract. 7,043 customers.</span><span class="pt" lang="pt-BR">Clientes que cancelaram, por contrato. 7.043 clientes.</span></figcaption></figure></article>
+<article class="proj "><div class="txt"><h3><span class="en" lang="en">Did Yu-Gi-Oh! cards get stronger?</span><span class="pt" lang="pt-BR">As cartas de Yu-Gi-Oh! ficaram mais fortes?</span></h3><p class="en" lang="en">In attack points, hardly. The change is in the text: a typical effect is now almost three times as long as in the first years. I analyzed 13,762 cards released from 1999 to 2025.</p><p class="pt" lang="pt-BR">Em pontos de ataque, quase nada. A mudança está no texto: um efeito típico hoje é quase três vezes maior que nos primeiros anos. Analisei 13.762 cartas lançadas de 1999 a 2025.</p><p class="tools">Python, Pandas, Matplotlib</p><p><a href="https://github.com/OsniFilipo/yugioh-card-evolution"><span class="en" lang="en">See the project on GitHub</span><span class="pt" lang="pt-BR">Ver o projeto no GitHub</span></a></p></div><figure><div class="cols"><div><b>28</b><i style="height:51px"></i><span>1999–2003</span></div><div><b>31</b><i style="height:56px"></i><span>2004–2008</span></div><div><b>40</b><i style="height:72px"></i><span>2009–2013</span></div><div><b>68</b><i style="height:123px"></i><span>2014–2018</span></div><div><b>83</b><i style="height:150px"></i><span>2019–2025</span></div></div><figcaption><span class="en" lang="en">Words per monster effect (median), by release period.</span><span class="pt" lang="pt-BR">Palavras por efeito de monstro (mediana), por período de lançamento.</span></figcaption></figure></article>
+<article class="proj "><div class="txt"><h3><span class="en" lang="en">Who survived the Titanic?</span><span class="pt" lang="pt-BR">Quem sobreviveu ao Titanic?</span></h3><p class="en" lang="en">Sex and class made the biggest difference. An exploratory analysis of 891 passengers.</p><p class="pt" lang="pt-BR">Sexo e classe fizeram a maior diferença. Uma análise exploratória de 891 passageiros.</p><p class="tools">Python, Pandas, Matplotlib</p><p><a href="https://github.com/OsniFilipo/titanic-survival-analysis"><span class="en" lang="en">See the project on GitHub</span><span class="pt" lang="pt-BR">Ver o projeto no GitHub</span></a></p></div><figure><div class="bars "><div class="bar"><span class="lab"><span class="en" lang="en">Women</span><span class="pt" lang="pt-BR">Mulheres</span></span><span class="track"><i style="width:92.8%"></i></span><b><span class="en" lang="en">74.2%</span><span class="pt" lang="pt-BR">74,2%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">Men</span><span class="pt" lang="pt-BR">Homens</span></span><span class="track"><i style="width:23.6%"></i></span><b><span class="en" lang="en">18.9%</span><span class="pt" lang="pt-BR">18,9%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">1st class</span><span class="pt" lang="pt-BR">1ª classe</span></span><span class="track"><i style="width:78.8%"></i></span><b><span class="en" lang="en">63%</span><span class="pt" lang="pt-BR">63%</span></b></div><div class="bar"><span class="lab"><span class="en" lang="en">3rd class</span><span class="pt" lang="pt-BR">3ª classe</span></span><span class="track"><i style="width:30.2%"></i></span><b><span class="en" lang="en">24.2%</span><span class="pt" lang="pt-BR">24,2%</span></b></div></div><figcaption><span class="en" lang="en">Survival rate by group.</span><span class="pt" lang="pt-BR">Taxa de sobrevivência por grupo.</span></figcaption></figure></article>
+</div></section>
+<section class="about" id="about"><div class="wrap"><img src="assets/osni-filipo.jpg" width="560" height="560" alt="Osni Filipo"><div><h2><span class="en" lang="en">About me</span><span class="pt" lang="pt-BR">Sobre mim</span></h2>
+<p class="en" lang="en">I am moving into data analytics after working with customer service, technical support and administrative routines, where I updated databases and analyzed documents. The Yu-Gi-Oh! project came from my interest in card games.</p><p class="pt" lang="pt-BR">Estou migrando para a área de dados depois de trabalhar com atendimento, suporte técnico e rotinas administrativas, em que atualizei banco de dados e analisei documentos. O projeto de Yu-Gi-Oh! nasceu do meu interesse por card games.</p>
+<dl><dt><span class="en" lang="en">I use</span><span class="pt" lang="pt-BR">Uso</span></dt><dd>SQL, Python, Pandas, Scikit-learn, Matplotlib, Jupyter Notebook</dd>
+<dt><span class="en" lang="en">Learning</span><span class="pt" lang="pt-BR">Aprendendo</span></dt><dd>Excel, Power BI</dd>
+<dt><span class="en" lang="en">Studies</span><span class="pt" lang="pt-BR">Estudos</span></dt><dd><span class="en" lang="en">Data analytics training, in progress. Computer Science at FMU, 2019 to 2022, not completed.</span><span class="pt" lang="pt-BR">Imersão em análise de dados, em andamento. Ciência da Computação na FMU, de 2019 a 2022, incompleto.</span></dd>
+<dt><span class="en" lang="en">Languages</span><span class="pt" lang="pt-BR">Idiomas</span></dt><dd><span class="en" lang="en">Portuguese (native), technical English (comprehension and writing), basic Spanish</span><span class="pt" lang="pt-BR">Português (nativo), inglês técnico (compreensão e escrita), espanhol básico</span></dd></dl>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><h2><span class="en" lang="en">Let’s talk</span><span class="pt" lang="pt-BR">Vamos conversar</span></h2>
+<p class="en" lang="en">If you have an opening for a junior data analyst, or a question about a project, send me a message.</p><p class="pt" lang="pt-BR">Se você tem uma vaga de analista de dados júnior, ou uma dúvida sobre algum projeto, me mande uma mensagem.</p>
+<ul><li><a href="mailto:osnifilipo@gmail.com">osnifilipo@gmail.com</a></li><li><a href="https://www.linkedin.com/in/osni-filipo/">LinkedIn</a></li><li><a href="https://github.com/OsniFilipo">GitHub</a></li></ul></div></section>
+</main>
+<script>
+const root=document.documentElement;
+function setLang(l){root.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('lang',l)}catch(e){}}
+let saved;try{saved=localStorage.getItem('lang')}catch(e){}
+setLang(saved==='en'||saved==='pt-BR'?saved:(navigator.language||'').startsWith('pt')?'pt-BR':'en');
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+const dots=[...document.querySelectorAll('#dots i')];
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=b.dataset.s;
+document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+dots.forEach((d,i)=>d.classList.toggle('on',i<(s==='model'?151:1)));
+model.hidden=s!=='model';rule.hidden=s!=='rule'});
+const model=document.getElementById('model'),rule=document.getElementById('rule');
+</script>
+</body></html>
